@@ -1,0 +1,16 @@
+{
+  "id": "forensic-energy-map",
+  "name": "Forensic Energy Map",
+  "status": "research baseline",
+  "summary": "Learns spatial forensic energy/noisiness maps that expose low-level traces used by AI-generated image detectors.",
+  "tech": ["Python", "PyTorch", "computer vision", "forensics", "RAG-ready project card"],
+  "highlights": [
+    "Patchwise spectral-energy teacher based on high-pass residuals and FFT power",
+    "Dual-head CNN that predicts both a dense forensic map and image-level synthetic probability",
+    "CLI entry points for training and heatmap inference",
+    "Scientific caution around post-processing, compression, resizing, and unseen generators"
+  ],
+  "links": {
+    "github": "https://github.com/paperwhite/forensic-energy-map"
+  }
+}
